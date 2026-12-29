@@ -1,11 +1,9 @@
 ## Hi there 👋
 
 
-**Mwesigye-Nicholas/Mwesigye-Nicholas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Mwesigye-Nicholas ✨
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on BillBO Hospital Management Desktop Application & ScalpelFlow Application (Backend for Mobile App)
+- 🔭 I’m currently working on BillBO Hospital Management Desktop Application version_02 & Task Flow Api(Backend for Mobile App)
 - 🌱 I’m currently learning DevOps and Specializing in AWS
 - 👯 I’m looking to collaborate on Nodejs Backend projects
 - 🤔 I’m looking for help with getting Nodejs backend Roles 
